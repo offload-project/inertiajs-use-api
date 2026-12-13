@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.3 - 2026-12-13
+
+### Changed
+- Update deps [#8](https://github.com/offload-project/inertiajs-use-api/pull/8)
+
+### Documentation
+- Update badges ([5d34f7b](https://github.com/offload-project/inertiajs-use-api/commit/5d34f7bb905f84e99f50703e999443da1d5d9f50))
+- Update badges ([a8100c7](https://github.com/offload-project/inertiajs-use-api/commit/a8100c7065d6c3355cd65c2e9b86b0176b0e9d07))
+
 ## v1.0.2 - 2026-06-14
 
 ### Documentation
